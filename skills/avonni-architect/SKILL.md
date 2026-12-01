@@ -4,7 +4,7 @@ description: Design and orchestrate multi-artifact Avonni solutions. MUST activa
 license: MIT
 compatibility: Requires Node.js >=18, the Avonni MCP server (with the toolsets of the artifact skills being orchestrated), and Salesforce CLI.
 metadata:
-    version: '1.0.0'
+    version: '1.0.1'
 ---
 
 # avonni-architect
@@ -30,7 +30,7 @@ These enforce the requirements listed in this skill's `compatibility` frontmatte
 1. **Node.js >= 18** — before Step 1, run `node --version`. If the command fails or the major version is below 18, stop and ask the user to install Node.js 18 or newer. Do not proceed.
 2. **Salesforce CLI** — before Step 1, run `sf --version`. If it fails, do NOT stop: warn the user once that the Salesforce CLI is not installed and that some artifact skills will have reduced capabilities, then continue.
 3. **Avonni MCP server** — before Step 1, verify the Avonni MCP tools are available in the session; if they are not, stop and ask the user to configure the Avonni MCP server. Reachability is confirmed by the first MCP call of the workflow (`list_components` with the first planned toolset, in Step 2): if that call fails after one retry, stop the same way. Never continue without the MCP.
-4. **Sub-skill availability** — once the plan names its artifact skills (Step 2), verify each one is available in the session's skill list. Match by exact name first; if no skill has that name, look for an available skill whose description covers building that artifact type and use it instead. If none exists, flag the artifact in the plan ("cannot be built in this session — install with `npx skills avonni/skills`") and exclude it from dispatch, together with any artifact that depends on it.
+4. **Sub-skill availability** — once the plan names its artifact skills (Step 2), verify each one is available in the session's skill list. Match by exact name first; if no skill has that name, look for an available skill whose description covers building that artifact type and use it instead. If none exists, flag the artifact in the plan ("cannot be built in this session — install with `npx skills add avonni/skills`") and exclude it from dispatch, together with any artifact that depends on it.
 
 ## Execution Workflow
 

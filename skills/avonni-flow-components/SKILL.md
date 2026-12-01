@@ -4,7 +4,7 @@ description: Add, update, or remove Avonni Flow Screen Components inside a Sales
 license: MIT
 compatibility: Requires Node.js >=18, the Avonni MCP server (flow toolset), and Salesforce CLI.
 metadata:
-    version: '1.1.1'
+    version: '1.1.2'
 ---
 
 # avonni-flow-components
@@ -19,7 +19,7 @@ This skill governs **only** the Avonni screen component fields inside a flow —
 
 It does **not** cover general flow logic. When a request also requires decisions, assignments, loops, record operations, or other flow elements, build the Avonni screen fields with this skill and handle the rest of the flow outside of it. When updating an existing flow, never restructure, reformat, or rewrite anything outside the Avonni component fields you were asked to change.
 
-If the request also requires building the artifact that launches or hosts this flow (a Dynamic Component, an Experience site page), stop and tell the user to restart with the avonni-architect skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills avonni/skills`.
+If the request also requires building the artifact that launches or hosts this flow (a Dynamic Component, an Experience site page), stop and tell the user to restart with the avonni-architect skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills add avonni/skills`.
 
 ## Prerequisites
 

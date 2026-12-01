@@ -4,7 +4,7 @@ description: Add, update, or remove Avonni components inside an existing Salesfo
 license: MIT
 compatibility: Requires Node.js >=18, the Avonni MCP server (experience toolset), and Salesforce CLI.
 metadata:
-    version: '1.1.0'
+    version: '1.1.1'
 ---
 
 # avonni-experience-components
@@ -33,7 +33,7 @@ This skill governs **only** the integration of Avonni components into an **exist
 
 It does **not** cover creating or configuring the site itself: sites, routes (`sfdc_cms__route`), themes (`sfdc_cms__theme`), branding sets, theme layouts, or pages must already exist and are handled by general Digital Experience tooling. When updating an existing view, never restructure, reformat, or rewrite anything outside the Avonni component nodes you were asked to change — leave layout sections, hidden regions, and non-Avonni components (e.g. `dxp_base:textBlock`, `community_*`) untouched unless the request is specifically about moving an Avonni component between them.
 
-If the request also requires building a flow or Dynamic Component the site components will call, stop and tell the user to restart with the avonni-architect skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills avonni/skills`.
+If the request also requires building a flow or Dynamic Component the site components will call, stop and tell the user to restart with the avonni-architect skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills add avonni/skills`.
 
 ## Prerequisites
 
