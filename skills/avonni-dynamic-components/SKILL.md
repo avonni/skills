@@ -4,7 +4,7 @@ description: Create or update Avonni Dynamic Components. Use when the user asks 
 license: MIT
 compatibility: Requires Node.js >=18, the Avonni MCP server (dynamic toolset), and Salesforce CLI.
 metadata:
-    version: '1.1.0'
+    version: '1.1.1'
 ---
 
 # avonni-dynamic-components
@@ -17,7 +17,7 @@ This skill works exclusively with the **`dynamic` toolset** of the Avonni MCP. A
 
 This skill describes how to use the Avonni Dynamic Components MCP to create or update components. You should use it for any user request that aims to create or update an Avonni Dynamic Component.
 
-If while working you discover the request also requires building another artifact type (a flow this component must launch, an Experience site page, another dynamic component to open), stop and tell the user to restart with the avonni-architect skill — do not build the other artifact with this skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills avonni/skills`.
+If while working you discover the request also requires building another artifact type (a flow this component must launch, an Experience site page, another dynamic component to open), stop and tell the user to restart with the avonni-architect skill — do not build the other artifact with this skill. If no skill named avonni-architect is available, redirect to any skill whose purpose is orchestrating multi-artifact Avonni solutions; if none exists, suggest installing it with `npx skills add avonni/skills`.
 
 ## Prerequisites
 
