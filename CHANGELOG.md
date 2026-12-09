@@ -2,6 +2,32 @@
 
 All notable changes to the Avonni skills are documented in this file. Versions follow the rules in [`CONTRIBUTING.md`](CONTRIBUTING.md#versioning).
 
+## 1.1.2 - 2026-12-01
+
+### avonni-architect 1.0.1
+
+#### Fixed
+
+-   Install command suggested for missing skills: `npx skills avonni/skills` failed with an unknown command error, replaced by `npx skills add avonni/skills`.
+
+### avonni-dynamic-components 1.1.1
+
+#### Fixed
+
+-   Install command suggested when the avonni-architect skill is missing: `npx skills avonni/skills` failed with an unknown command error, replaced by `npx skills add avonni/skills`.
+
+### avonni-experience-components 1.1.1
+
+#### Fixed
+
+-   Install command suggested when the avonni-architect skill is missing: `npx skills avonni/skills` failed with an unknown command error, replaced by `npx skills add avonni/skills`.
+
+### avonni-flow-components 1.1.2
+
+#### Fixed
+
+-   Install command suggested when the avonni-architect skill is missing: `npx skills avonni/skills` failed with an unknown command error, replaced by `npx skills add avonni/skills`.
+
 ## 1.1.1 - 2026-11-17
 
 ### avonni-flow-components 1.1.1
