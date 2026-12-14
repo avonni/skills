@@ -2,6 +2,14 @@
 
 All notable changes to the Avonni skills are documented in this file. Versions follow the rules in [`CONTRIBUTING.md`](CONTRIBUTING.md#versioning).
 
+## 1.1.3 - 2026-12-14
+
+### avonni-experience-components 1.1.2
+
+#### Fixed
+
+-   Flows opened with Open Flow Dialog or Open Flow Panel didn't load on the published site when they weren't also on a page of the site. The plan and the summary now tell the user to add each flow to a page of the site, then publish.
+
 ## 1.1.2 - 2026-12-01
 
 ### avonni-architect 1.0.1
