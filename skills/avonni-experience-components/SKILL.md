@@ -87,7 +87,6 @@ Run `node <skill_base_directory>/scripts/validate-view.mjs <path-to-content.json
 
 -   Tell the user which view file was updated and where components were placed or changed.
 -   Tell them the site was not deployed or published.
--   If a component opens a flow with Open Flow Dialog or Open Flow Panel, tell them to add that flow to a page of the site before they publish, or it won't load (see `references/interactions.md`).
 -   Summarize what changed compared to the previous version (added / changed / removed).
 
 ## Authority
